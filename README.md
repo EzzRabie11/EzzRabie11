@@ -180,3 +180,28 @@ A frontend project focused on creating an organized and visually appealing websi
 <p align="center">
   <b>✨ Every project is another step forward!</b>
 </p>
+
+
+
+## 🤝 Let's Connect!
+
+<p align="center">
+  <b>Have an idea or want to collaborate?</b><br>
+  Feel free to reach out. I'd love to hear from you!
+</p>
+
+<p align="center">
+  <a href="https://wa.me/YOUR_PHONE_NUMBER">
+    <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp">
+  </a>
+  <a href="https://www.linkedin.com/in/ezz-rabie-2242b0277/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+  </a>
+  <a href="mailto:zizorabie2006@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail">
+  </a>
+</p>
+
+<p align="center">
+  <i>✨ Let's build something amazing together!</i>
+</p>
